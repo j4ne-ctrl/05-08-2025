@@ -21,6 +21,7 @@ public class tugas_data_siswa {
             15,15,15,16,16
         };
 
+        // reminder, int i= 0 itu index
         for (int i= 0; i < nama.length; i++){
             System.out.println("Siswa ke-" + (i + 1));
             System.out.println("Nama : " + nama[i]);
